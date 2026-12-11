@@ -26,6 +26,43 @@
     box-shadow: 0 16px 32px rgba(13, 110, 253, 0.25);
 }
 
+.carousel-slide {
+    min-height: 420px;
+    display: flex;
+    align-items: flex-end;
+    background-size: cover;
+    background-position: center;
+}
+
+.carousel-slide-one {
+    background: linear-gradient(135deg, #0d6efd 0%, #6610f2 100%);
+}
+
+.carousel-slide-two {
+    background: linear-gradient(135deg, #198754 0%, #20c997 100%);
+}
+
+.carousel-slide-three {
+    background: linear-gradient(135deg, #fd7e14 0%, #dc3545 100%);
+}
+
+.carousel-slide-four {
+    background: linear-gradient(135deg, #212529 0%, #495057 100%);
+}
+
+.carousel-slide-five {
+    background: linear-gradient(135deg, #6f42c1 0%, #d63384 100%);
+}
+
+.carousel-caption {
+    right: 12%;
+    bottom: 15%;
+    left: 12%;
+    padding: 24px 32px;
+    border-radius: 16px;
+    background: rgba(0, 0, 0, 0.45);
+}
+
 @media (max-width: 991.98px) {
     .hero-section {
         min-height: auto;
