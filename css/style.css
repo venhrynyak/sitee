@@ -1,0 +1,38 @@
+.hero-section {
+    min-height: calc(100vh - 56px);
+    padding: 80px 0;
+    background: linear-gradient(135deg, #f8fafc 0%, #eef4ff 100%);
+}
+
+.hero-card {
+    min-height: 380px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 20px 50px rgba(37, 99, 235, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.8);
+}
+
+.hero-icon {
+    width: 112px;
+    height: 112px;
+    display: grid;
+    place-items: center;
+    border-radius: 32px;
+    color: #fff;
+    background: linear-gradient(135deg, #0d6efd, #6f42c1);
+    box-shadow: 0 16px 32px rgba(13, 110, 253, 0.25);
+}
+
+@media (max-width: 991.98px) {
+    .hero-section {
+        min-height: auto;
+        padding: 64px 0;
+    }
+
+    .hero-card {
+        min-height: 320px;
+    }
+}
